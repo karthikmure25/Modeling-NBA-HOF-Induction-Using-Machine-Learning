@@ -92,7 +92,7 @@ Each run randomly picks 10 Hall of Famers and 10 non-Hall of Famers as the test 
 
 ```bash
 git clone https://github.com/karthikmure25/[REPO-NAME].git
-cd [REPO-NAME]
+cd Modeling-NBA-HOF-Induction-Using-Machine-Learning
 pip install pandas matplotlib
 python hof_model.py          # one train/test split
 python evaluate_splits.py    # averaged over 200 splits
